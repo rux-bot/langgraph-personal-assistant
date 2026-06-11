@@ -1,0 +1,5 @@
+.env
+pa_vecdb/
+venv/
+__pycache__/
+*.pyc
